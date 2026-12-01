@@ -16,6 +16,7 @@
         "activityErrorBadge.foreground": "#FFFFFF",
         "activityWarningBadge.background": "#F39A20",
         "activityWarningBadge.foreground": "#2B2111",
+        "agentSessionNeedsInput.foreground": "#B86A07",
         "badge.background": "#A85843",
         "badge.foreground": "#FFFFFF",
         "banner.background": "#FFFFFF",

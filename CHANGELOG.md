@@ -2,6 +2,16 @@
 
 All notable changes to **Hypnotic Copper** will be documented in this file.
 
+## [1.7.2] - 2026-12-01
+
+### Added
+
+- Palette amber for the Agents window's "needs input" marker in all three variants.
+
+### Changed
+
+- A slightly stronger current-line highlight in Metal.
+
 ## [1.7.1] - 2026-11-11
 
 ### Changed

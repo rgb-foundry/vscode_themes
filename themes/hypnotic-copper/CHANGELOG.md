@@ -2,6 +2,16 @@
 
 All notable changes to **Hypnotic Copper** will be documented in this file.
 
+## [1.7.2] - 2026-12-01
+
+### Added
+
+- A palette color for the Agents window's "needs input" marker on session rows (new in VS Code 1.147): amber `#EBC15A` in Dark, `#A15C16` in Metal, and `#B86A07` in Glow. Glow and Metal used VS Code's default amber, which is outside the palette.
+
+### Changed
+
+- Metal's current-line highlight is a little stronger (white at 40% instead of 25%), so the line with the cursor is as easy to find as in Glow and Dark.
+
 ## [1.7.1] - 2026-11-11
 
 ### Changed
